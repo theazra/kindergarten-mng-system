@@ -1,4 +1,4 @@
-# 👶 Kindergarten Management System
+#  Kindergarten Management System
 
 Full-stack web application for managing kindergarten operations, built with **Laravel (PHP)** and **MySQL** using the MVC architectural pattern.
 
@@ -6,7 +6,7 @@ Full-stack web application for managing kindergarten operations, built with **La
 
 ## 🎥 Demo
 
-![Demo](assets/video_demo.gif)
+![Demo](video_demo.gif)
 
 ---
 
