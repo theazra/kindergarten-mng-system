@@ -16,7 +16,7 @@
                                 <thead>
                                     <tr>
                                         <th>#</th>
-                                        <th>Naziv razreda</th>
+                                        <th>Naziv grupe</th>
                                         <th>Uzrast</th>
                                         <th>Voditelj grupe</th>
                                     </tr>

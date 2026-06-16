@@ -6,7 +6,7 @@
     <div class="card-body">
         <form action="{{ url('razredi') }}" method="post">
             {!! csrf_field() !!}
-            <label>Naziv razreda</label></br>
+            <label>Naziv grupe</label></br>
             <input type="text" name="naziv_razreda" id="naziv_razreda" class="form-control"></br>
             <label>Uzrast</label></br>
             <input type="text" name="uzrast" id="uzrast" class="form-control"></br>

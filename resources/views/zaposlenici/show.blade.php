@@ -1,7 +1,7 @@
 @extends('layout')
 @section('content')
 <div class="card">
-    <div class="card-header">Polaznici</div>
+    <div class="card-header">Zaposlenik</div>
     <div class="card-body">
 
         <div class="card-body">

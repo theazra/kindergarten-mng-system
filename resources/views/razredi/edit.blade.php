@@ -8,7 +8,7 @@
             {!! csrf_field() !!}
             @method("PATCH")
             <input type="hidden" name="id" value="{{ $razredi->id }}" />
-            <label>Naziv razreda</label></br>
+            <label>Naziv grupe</label></br>
             <input type="text" name="naziv_razreda" id="naziv_razreda" value="{{ $razredi->naziv_razreda }}" class="form-control" /></br>
             <label>Uzrast</label></br>
             <input type="text" name="uzrast" id="uzrast" value="{{ $razredi->uzrast }}" class="form-control" /></br>
